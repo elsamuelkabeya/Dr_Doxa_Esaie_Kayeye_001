@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Doxa-Esaïe KAYEYE | Théologien, Auteur, Pasteur</title>
+    <meta name="description" content="Dr. Doxa-Esaïe KAYEYE, théologien, professeur, pasteur et auteur, fondateur de l'Église Alpha Yadel.">
+    <style>
+        :root {
+            --primary-dark: #0d1b2a;
+            --primary-blue: #1b263b;
+            --secondary-gold: #d4af37;
+            --light-gold: #f4e8c1;
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+            --medium-gray: #e9ecef;
+            --dark-gray: #6c757d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            color: var(--primary-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3 {
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        h1 { font-size: 2.8rem; }
+        h2 { font-size: 2.2rem; margin-bottom: 1.5rem; }
+        h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+
+        p { margin-bottom: 1.5rem; }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--secondary-gold);
+            color: var(--primary-dark);
+        }
+
+        .btn-primary:hover {
+            background-color: #c19d2e;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--secondary-gold);
+            border: 2px solid var(--secondary-gold);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--secondary-gold);
+            color: var(--primary-dark);
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            position: relative;
+            margin-bottom: 3rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-gold);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* ===== LANGUAGE TOGGLE ===== */
+        .language-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1001;
+            display: flex;
+            background-color: var(--primary-dark);
+            border-radius: 30px;
+            padding: 5px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .lang-btn {
+            padding: 8px 16px;
+            border: none;
+            background: transparent;
+            color: var(--white);
+            font-weight: 600;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .lang-btn.active {
+            background-color: var(--secondary-gold);
+            color: var(--primary-dark);
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            padding: 15px 0;
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand .logo-name {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--primary-dark);
+        }
+
+        .nav-brand .logo-title {
+            font-size: 0.85rem;
+            color: var(--dark-gray);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+        }
+
+        .nav-toggle span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--primary-dark);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            font-weight: 600;
+            color: var(--primary-dark);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: var(--secondary-gold);
+        }
+
+        .church-link a {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+        }
+
+        .church-link a:hover {
+            background-color: var(--secondary-gold);
+            color: var(--primary-dark);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding-top: 150px;
+            padding-bottom: 100px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-text {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .hero-subtitle {
+            color: var(--secondary-gold);
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-desc {
+            color: var(--dark-gray);
+            margin-bottom: 30px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .image-frame {
+            position: relative;
+            width: 350px;
+            height: 450px;
+        }
+
+        .portrait {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+            position: relative;
+            z-index: 1;
+        }
+
+        .image-decoration {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 5px solid var(--secondary-gold);
+            border-radius: 10px;
+            top: 20px;
+            left: 20px;
+            z-index: 0;
+        }
+
+        /* ===== QUICK LINKS ===== */
+        .quick-links {
+            background-color: var(--primary-dark);
+            padding: 60px 0;
+        }
+
+        .quick-links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .quick-link {
+            background-color: var(--primary-blue);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            color: var(--white);
+            transition: all 0.3s ease;
+        }
+
+        .quick-link:hover {
+            transform: translateY(-10px);
+            background-color: #223150;
+        }
+
+        .quick-link i {
+            font-size: 2.5rem;
+            color: var(--secondary-gold);
+            margin-bottom: 20px;
+        }
+
+        /* ===== BOOKS ===== */
+        .books {
+            background-color: var(--light-gray);
+        }
+
+        .book-filters {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            background-color: var(--white);
+            border: 2px solid var(--medium-gray);
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .filter-btn.active {
+            background-color: var(--secondary-gold);
+            border-color: var(--secondary-gold);
+        }
+
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .book-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .book-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .book-cover {
+            height: 300px;
+            background-color: var(--medium-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-gray);
+        }
+
+        .book-info {
+            padding: 20px;
+        }
+
+        .book-category {
+            background-color: var(--light-gold);
+            color: var(--primary-dark);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* ===== TIMELINE ===== */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background-color: var(--secondary-gold);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-date {
+            flex: 1;
+            padding: 20px;
+            text-align: right;
+            font-weight: 700;
+            color: var(--secondary-gold);
+        }
+
+        .timeline-content {
+            flex: 1;
+            padding: 20px;
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin: 0 20px;
+        }
+
+        /* ===== EVENTS ===== */
+        .events {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .event-card {
+            display: flex;
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        .event-date {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 20px;
+            text-align: center;
+            min-width: 120px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .event-details {
+            padding: 20px;
+            flex: 1;
+        }
+
+        /* ===== MEDIA ===== */
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .media-item {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .media-thumbnail {
+            height: 200px;
+            background-color: var(--medium-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            position: relative;
+        }
+
+        .media-info {
+            padding: 20px;
+        }
+
+        /* ===== BLOG ===== */
+        .blog-posts {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .blog-post {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* ===== CONTACT ===== */
+        .contact-content {
+            display: flex;
+            gap: 50px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .contact-form {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            padding: 15px;
+            border: 1px solid var(--medium-gray);
+            border-radius: 4px;
+            font-family: inherit;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-content {
+                flex-direction: column;
+            }
+            
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-toggle {
+                display: flex;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--white);
+                width: 100%;
+                padding: 20px 0;
+                transition: 0.3s;
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .nav-menu li {
+                margin: 0;
+                width: 100%;
+            }
+            
+            .nav-menu a {
+                display: block;
+                padding: 15px 30px;
+            }
+            
+            .hero {
+                padding-top: 130px;
+            }
+            
+            .image-frame {
+                width: 250px;
+                height: 330px;
+            }
+            
+            .event-card {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-actions {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .books-grid,
+            .media-grid,
+            .blog-posts {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="doxakayeye.html">
+                    <div class="logo-text">
+                        <div class="logo-name">Dr. Doxa-Esaïe KAYEYE</div>
+                        <div class="logo-title">Théologien · Auteur · Pasteur</div>
+                    </div>
+                </a>
+            </div>
+            
+            <button class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#books">Livres</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#speaking">Conférences</a></li>
+                <li><a href="#media">Média</a></li>
+                <li><a href="#blog">Articles</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="church-link">
+                    <a href="alphayadelchurch.html">
+                        <i class="fas fa-church"></i> Église Alpha Yadel
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Dr. Doxa-Esaïe KAYEYE</h1>
+                    <p class="hero-subtitle">Théologien, Professeur, Pasteur & Auteur</p>
+                    <p class="hero-desc">Expert en théologie systématique, leadership chrétien et ministère prophétique. Fondateur de l'Église Alpha Yadel et des Éditions CHRIA.</p>
+                    <div class="hero-actions">
+                        <a href="#books" class="btn btn-primary">Voir Mes Livres</a>
+                        <a href="#contact" class="btn btn-secondary">Inviter comme Conférencier</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <div class="portrait" style="background: linear-gradient(135deg, var(--primary-blue), var(--primary-dark)); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                            Portrait de Dr. Kayeye
+                        </div>
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="quick-links-grid">
+                <a href="#books" class="quick-link">
+                    <i class="fas fa-book"></i>
+                    <h3>Livres & Publications</h3>
+                    <p>Découvrez mes œuvres théologiques</p>
+                </a>
+                <a href="#speaking" class="quick-link">
+                    <i class="fas fa-microphone"></i>
+                    <h3>Conférences</h3>
+                    <p>Calendrier des événements</p>
+                </a>
+                <a href="#media" class="quick-link">
+                    <i class="fas fa-video"></i>
+                    <h3>Média</h3>
+                    <p>Sermons et enseignements</p>
+                </a>
+                <a href="alphayadelchurch.html" class="quick-link">
+                    <i class="fas fa-church"></i>
+                    <h3>Église Alpha Yadel</h3>
+                    <p>Visitez le site de l'église</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">À Propos</h2>
+            <div class="about-content">
+                <div style="display: flex; gap: 50px; align-items: center;">
+                    <div style="flex: 1;">
+                        <div style="height: 400px; background: linear-gradient(135deg, var(--primary-blue), var(--primary-dark)); border-radius: 8px;"></div>
+                    </div>
+                    <div style="flex: 1;">
+                        <h3>Biographie</h3>
+                        <p>Dr. Doxa-Esaïe KAYEYE est un théologien renommé, professeur, pasteur et auteur prolifique. Il est le fondateur de l'Église Alpha Yadel, présente dans plusieurs pays d'Afrique centrale et australe.</p>
+                        <p>Avec plus de 20 ans d'expérience dans le ministère, il a enseigné la théologie dans plusieurs institutions et publié de nombreux ouvrages sur la théologie systématique, le leadership chrétien et le ministère prophétique.</p>
+                        <a href="#cv" class="btn btn-primary" style="margin-top: 20px;">Voir le CV Complet</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Section -->
+    <section id="books" class="section books">
+        <div class="container">
+            <h2 class="section-title">Livres & Publications</h2>
+            <p style="text-align: center; color: var(--dark-gray); margin-bottom: 3rem;">Une sélection de mes œuvres théologiques</p>
+            
+            <div class="book-filters">
+                <button class="filter-btn active">Tous</button>
+                <button class="filter-btn">Théologie</button>
+                <button class="filter-btn">Leadership</button>
+                <button class="filter-btn">Ministère Prophétique</button>
+            </div>
+            
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover">
+                        <i class="fas fa-book" style="font-size: 3rem;"></i>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Théologie</span>
+                        <h3>Introduction à la Théologie Systématique</h3>
+                        <p>Un guide complet des doctrines fondamentales de la foi chrétienne.</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px;">
+                            <button class="btn btn-primary" style="padding: 8px 16px;">Acheter</button>
+                            <button class="btn btn-secondary" style="padding: 8px 16px;">Extrait PDF</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card">
+                    <div class="book-cover">
+                        <i class="fas fa-book" style="font-size: 3rem;"></i>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Leadership</span>
+                        <h3>Leadership Serviteur</h3>
+                        <p>Les principes bibliques du leadership basé sur le modèle de Jésus.</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px;">
+                            <button class="btn btn-primary" style="padding: 8px 16px;">Acheter</button>
+                            <button class="btn btn-secondary" style="padding: 8px 16px;">Extrait PDF</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card">
+                    <div class="book-cover">
+                        <i class="fas fa-book" style="font-size: 3rem;"></i>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Prophétique</span>
+                        <h3>Le Ministère Prophétique Biblique</h3>
+                        <p>Comprendre et pratiquer le ministère prophétique selon les Écritures.</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px;">
+                            <button class="btn btn-primary" style="padding: 8px 16px;">Acheter</button>
+                            <button class="btn btn-secondary" style="padding: 8px 16px;">Extrait PDF</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Timeline -->
+    <section id="cv" class="section cv">
+        <div class="container">
+            <h2 class="section-title">Parcours Académique & Ministériel</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2020 - Présent</div>
+                    <div class="timeline-content">
+                        <h3>Fondateur & Président des Éditions CHRIA</h3>
+                        <p>Publication d'ouvrages théologiques et ressources pour la formation des leaders.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2015 - Présent</div>
+                    <div class="timeline-content">
+                        <h3>Fondateur & Pasteur Principal - Église Alpha Yadel</h3>
+                        <p>Direction de l'Église Alpha Yadel avec branches en RDC, Zambie, Tanzanie et Afrique du Sud.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2008</div>
+                    <div class="timeline-content">
+                        <h3>Doctorat en Théologie</h3>
+                        <p>Obtention du doctorat avec spécialisation en théologie systématique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events -->
+    <section id="speaking" class="section speaking">
+        <div class="container">
+            <h2 class="section-title">Conférences & Événements</h2>
+            
+            <div class="events">
+                <div class="event-card">
+                    <div class="event-date">
+                        <div style="font-size: 2rem; font-weight: 700;">15</div>
+                        <div>OCT 2023</div>
+                    </div>
+                    <div class="event-details">
+                        <h3>Conférence sur le Leadership Chrétien</h3>
+                        <p style="color: var(--secondary-gold); font-weight: 600;">Lubumbashi, RDC</p>
+                        <p>Une conférence intensive de 3 jours sur les principes bibliques du leadership.</p>
+                        <a href="#" style="color: var(--secondary-gold); font-weight: 600;">Détails & Inscription →</a>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <div class="event-date">
+                        <div style="font-size: 2rem; font-weight: 700;">05</div>
+                        <div>NOV 2023</div>
+                    </div>
+                    <div class="event-details">
+                        <h3>Séminaire de Théologie Systématique</h3>
+                        <p style="color: var(--secondary-gold); font-weight: 600;">Lusaka, Zambie</p>
+                        <p>Séminaire approfondi sur les doctrines fondamentales de la foi chrétienne.</p>
+                        <a href="#" style="color: var(--secondary-gold); font-weight: 600;">Détails & Inscription →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media -->
+    <section id="media" class="section media">
+        <div class="container">
+            <h2 class="section-title">Galerie Média</h2>
+            <p style="text-align: center; color: var(--dark-gray); margin-bottom: 3rem;">Sermons, enseignements et photos d'événements</p>
+            
+            <div class="media-grid">
+                <div class="media-item">
+                    <div class="media-thumbnail">
+                        <i class="fas fa-play-circle" style="font-size: 3rem;"></i>
+                    </div>
+                    <div class="media-info">
+                        <h3>La Foi qui Déplace les Montagnes</h3>
+                        <p style="color: var(--dark-gray);">10 Septembre 2023</p>
+                    </div>
+                </div>
+                
+                <div class="media-item">
+                    <div class="media-thumbnail">
+                        <i class="fas fa-play-circle" style="font-size: 3rem;"></i>
+                    </div>
+                    <div class="media-info">
+                        <h3>Introduction à la Théologie Systématique</h3>
+                        <p style="color: var(--dark-gray);">25 Août 2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="section blog">
+        <div class="container">
+            <h2 class="section-title">Articles & Réflexions</h2>
+            <p style="text-align: center; color: var(--dark-gray); margin-bottom: 3rem;">Partages théologiques et notes de leadership</p>
+            
+            <div class="blog-posts">
+                <div class="blog-post">
+                    <div style="color: var(--secondary-gold); font-weight: 600; margin-bottom: 10px;">5 Octobre 2023</div>
+                    <h3>L'Importance de la Théologie dans le Ministère Contemporain</h3>
+                    <p>Une réflexion sur le rôle crucial de la formation théologique pour les leaders d'aujourd'hui...</p>
+                    <a href="#" style="color: var(--secondary-gold); font-weight: 600;">Lire plus →</a>
+                </div>
+                
+                <div class="blog-post">
+                    <div style="color: var(--secondary-gold); font-weight: 600; margin-bottom: 10px;">20 Septembre 2023</div>
+                    <h3>Leadership Serviteur: Le Modèle de Jésus</h3>
+                    <p>Comment appliquer les principes du leadership serviteur dans nos églises aujourd'hui...</p>
+                    <a href="#" style="color: var(--secondary-gold); font-weight: 600;">Lire plus →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p style="text-align: center; color: var(--dark-gray); margin-bottom: 3rem;">Pour les invitations de conférences, consultations éditoriales et demandes académiques</p>
+            
+            <div class="contact-content">
+                <div style="flex: 1;">
+                    <div style="display: flex; align-items: flex-start; margin-bottom: 30px;">
+                        <i class="fas fa-envelope" style="font-size: 1.5rem; color: var(--secondary-gold); margin-right: 15px;"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contact@doxakayeye.com</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; align-items: flex-start; margin-bottom: 30px;">
+                        <i class="fas fa-phone" style="font-size: 1.5rem; color: var(--secondary-gold); margin-right: 15px;"></i>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p>+243 XXX XXX XXX</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; gap: 15px; margin-top: 30px;">
+                        <a href="#" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background-color: var(--primary-dark); color: var(--white); border-radius: 50%;">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background-color: var(--primary-dark); color: var(--white); border-radius: 50%;">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <input type="text" placeholder="Votre nom" required>
+                    <input type="email" placeholder="Votre email" required>
+                    <select required>
+                        <option value="" disabled selected>Sujet de votre message</option>
+                        <option value="speaking">Invitation comme conférencier</option>
+                        <option value="consultation">Consultation éditoriale</option>
+                        <option value="academic">Question académique</option>
+                    </select>
+                    <textarea placeholder="Votre message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3 style="color: var(--white); margin-bottom: 10px;">Dr. Doxa-Esaïe KAYEYE</h3>
+                    <p style="color: var(--medium-gray);">Théologien, Auteur, Pasteur, Fondateur de l'Église Alpha Yadel</p>
+                </div>
+                
+                <div>
+                    <h4 style="color: var(--white); margin-bottom: 20px;">Liens Rapides</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="#about" style="color: var(--medium-gray);">À Propos</a></li>
+                        <li><a href="#books" style="color: var(--medium-gray);">Livres</a></li>
+                        <li><a href="#contact" style="color: var(--medium-gray);">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 style="color: var(--white); margin-bottom: 20px;">Église Alpha Yadel</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="alphayadelchurch.html" style="color: var(--medium-gray);">Site Web de l'Église</a></li>
+                        <li><a href="alphayadelchurch.html#branches" style="color: var(--medium-gray);">Branches</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.1); color: var(--medium-gray);">
+                <p>© 2023 Dr. Doxa-Esaïe KAYEYE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+        
+        // Language Toggle
+        const langButtons = document.querySelectorAll('.lang-btn');
+        const translations = {
+            'fr': {
+                'home': 'Accueil',
+                'about': 'À Propos',
+                'books': 'Livres',
+                'cv': 'CV',
+                'speaking': 'Conférences',
+                'media': 'Média',
+                'blog': 'Articles',
+                'contact': 'Contact',
+                'church': 'Église Alpha Yadel',
+                'hero_title': 'Dr. Doxa-Esaïe KAYEYE',
+                'hero_subtitle': 'Théologien, Professeur, Pasteur & Auteur',
+                'hero_desc': 'Expert en théologie systématique, leadership chrétien et ministère prophétique. Fondateur de l\'Église Alpha Yadel et des Éditions CHRIA.',
+                'view_books': 'Voir Mes Livres',
+                'invite_speaker': 'Inviter comme Conférencier'
+            },
+            'en': {
+                'home': 'Home',
+                'about': 'About',
+                'books': 'Books',
+                'cv': 'CV',
+                'speaking': 'Speaking',
+                'media': 'Media',
+                'blog': 'Articles',
+                'contact': 'Contact',
+                'church': 'Alpha Yadel Church',
+                'hero_title': 'Dr. Doxa-Esaïe KAYEYE',
+                'hero_subtitle': 'Theologian, Professor, Pastor & Author',
+                'hero_desc': 'Expert in systematic theology, Christian leadership and prophetic ministry. Founder of Alpha Yadel Church and CHRIA Editions.',
+                'view_books': 'View My Books',
+                'invite_speaker': 'Invite as Speaker'
+            }
+        };
+        
+        let currentLang = 'fr';
+        
+        langButtons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const lang = e.target.dataset.lang;
+                currentLang = lang;
+                
+                // Update active button
+                langButtons.forEach(b => b.classList.remove('active'));
+                e.target.classList.add('active');
+                
+                // Update page content
+                updateContent(lang);
+            });
+        });
+        
+        function updateContent(lang) {
+            // Update navigation
+            document.querySelectorAll('.nav-menu a').forEach((link, index) => {
+                const keys = ['home', 'about', 'books', 'cv', 'speaking', 'media', 'blog', 'contact'];
+                if (keys[index]) {
+                    link.textContent = translations[lang][keys[index]];
+                }
+            });
+            
+            // Update church link
+            document.querySelector('.church-link a').innerHTML = 
+                `<i class="fas fa-church"></i> ${translations[lang]['church']}`;
+            
+            // Update hero section
+            document.querySelector('.hero-title').textContent = translations[lang]['hero_title'];
+            document.querySelector('.hero-subtitle').textContent = translations[lang]['hero_subtitle'];
+            document.querySelector('.hero-desc').textContent = translations[lang]['hero_desc'];
+            document.querySelector('.hero-actions a:first-child').textContent = translations[lang]['view_books'];
+            document.querySelector('.hero-actions a:last-child').textContent = translations[lang]['invite_speaker'];
+        }
+        
+        // Book Filtering
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const bookCards = document.querySelectorAll('.book-card');
+        
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const filter = btn.textContent.toLowerCase();
+                
+                // Filter books
+                bookCards.forEach(card => {
+                    if (filter === 'tous' || card.querySelector('.book-category').textContent.toLowerCase().includes(filter)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Form Submission
+        const contactForm = document.querySelector('.contact-form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert(currentLang === 'fr' ? 'Message envoyé avec succès!' : 'Message sent successfully!');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>

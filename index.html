@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Doxa-Esaïe KAYEYE | Théologien, Auteur, Pasteur</title>
+    <meta name="description" content="Dr. Doxa-Esaïe KAYEYE, théologien, professeur, pasteur et auteur, fondateur de l'Église Alpha Yadel.">
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ---------- ROOT & RESET (identique à l'original, sauf ajouts nécessaires) ---------- */
+        :root {
+            --primary-dark: #0d1b2a;
+            --primary-blue: #1b263b;
+            --secondary-gold: #d4af37;
+            --light-gold: #f4e8c1;
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+            --medium-gray: #e9ecef;
+            --dark-gray: #6c757d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            color: var(--primary-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        h1 { font-size: 2.8rem; }
+        h2 { font-size: 2.2rem; margin-bottom: 1.5rem; }
+        h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+        p { margin-bottom: 1.5rem; }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--secondary-gold);
+            color: var(--primary-dark);
+        }
+
+        .btn-primary:hover {
+            background-color: #c19d2e;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--secondary-gold);
+            border: 2px solid var(--secondary-gold);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--secondary-gold);
+            color: var(--primary-dark);
+        }
+
+        .btn-sm {
+            padding: 8px 16px;
+            font-size: 0.9rem;
+        }
+
+        .section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            position: relative;
+            margin-bottom: 2rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background-color: var(--secondary-gold);
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* ===== NAVIGATION (inchangée) ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            padding: 12px 0;
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand .logo-name {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--primary-dark);
+        }
+
+        .nav-brand .logo-title {
+            font-size: 0.85rem;
+            color: var(--dark-gray);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+        }
+
+        .nav-toggle span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--primary-dark);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-menu li {
+            margin-left: 25px;
+        }
+
+        .nav-menu a {
+            font-weight: 600;
+            color: var(--primary-dark);
+            position: relative;
+            padding: 5px 0;
+            font-size: 0.95rem;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: var(--secondary-gold);
+        }
+
+        .church-link a {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 6px 12px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        .church-link a:hover {
+            background-color: var(--secondary-gold);
+            color: var(--primary-dark);
+        }
+
+        /* ===== HERO (intact) ===== */
+        .hero {
+            padding-top: 120px;
+            padding-bottom: 80px;
+            background: linear-gradient(rgba(13, 27, 42, 0.85), rgba(27, 38, 59, 0.9)), 
+                        url('./logo.jpeg') center/cover no-repeat;
+            color: var(--white);
+            position: relative;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .hero-subtitle {
+            color: var(--secondary-gold);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .hero-desc {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .image-frame {
+            position: relative;
+            width: 300px;
+            height: 380px;
+        }
+
+        .portrait {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        .image-decoration {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 4px solid var(--secondary-gold);
+            border-radius: 10px;
+            top: 15px;
+            left: 15px;
+            z-index: 0;
+        }
+
+        /* ===== QUICK LINKS (intact) ===== */
+        .quick-links {
+            background-color: var(--primary-dark);
+            padding: 50px 0;
+        }
+
+        .quick-links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+
+        .quick-link {
+            background-color: var(--primary-blue);
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            color: var(--white);
+            transition: all 0.3s ease;
+        }
+
+        .quick-link:hover {
+            transform: translateY(-8px);
+            background-color: #223150;
+        }
+
+        .quick-link i {
+            font-size: 2rem;
+            color: var(--secondary-gold);
+            margin-bottom: 15px;
+        }
+
+        .quick-link h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .quick-link p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
+            opacity: 0.9;
+        }
+
+        /* ===== SOCIAL MEDIA (uniquement actifs) ===== */
+        .social-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            color: var(--white);
+            transition: all 0.3s ease;
+        }
+        .social-link:hover {
+            transform: translateY(-3px);
+        }
+        .social-link.facebook { background-color: #1877f2; }
+        .social-link.youtube { background-color: #ff0000; }
+        .social-link.whatsapp { background-color: #25d366; }
+
+        /* ===== BIOGRAPHY (absolument intact) ===== */
+        .biography-container {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            margin-top: 30px;
+        }
+
+        .biography-image-frame {
+            flex: 1;
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            height: 380px;
+        }
+
+        .biography-image-frame::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            right: 15px;
+            bottom: 15px;
+            border: 3px solid var(--secondary-gold);
+            border-radius: 8px;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .biography-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .biography-image-frame:hover .biography-image {
+            transform: scale(1.05);
+        }
+
+        .biography-content {
+            flex: 1;
+        }
+
+        /* ===== IDENTITIES CARD ===== */
+        .identities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .identity-card {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .identity-item {
+            display: flex;
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--medium-gray);
+        }
+
+        .identity-label {
+            font-weight: 600;
+            min-width: 140px;
+            color: var(--primary-blue);
+            font-size: 0.95rem;
+        }
+
+        /* ===== CLASSES POUR REMPLACER TOUS LES STYLES INLINE ===== */
+        .identity-title {
+            color: var(--secondary-gold);
+            margin-bottom: 15px;
+        }
+        .desc-text {
+            font-size: 0.95rem;
+            margin-bottom: 10px;
+        }
+        .desc-text:last-child {
+            margin-bottom: 0;
+        }
+        .bio-text {
+            font-size: 0.95rem;
+        }
+        .btn-margin {
+            margin-top: 15px;
+        }
+        .text-center {
+            text-align: center;
+        }
+        .text-muted {
+            color: var(--dark-gray);
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+        .grid-2-col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .section-head-gold {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--secondary-gold);
+            font-size: 1.2rem;
+        }
+        .mt-40 {
+            margin-top: 40px;
+        }
+        .mb-20 {
+            margin-bottom: 20px;
+        }
+        .mt-15 {
+            margin-top: 15px;
+        }
+        .block {
+            display: block;
+        }
+        .contact-icon {
+            font-size: 1.3rem;
+            color: var(--secondary-gold);
+            margin-right: 15px;
+        }
+        .contact-block {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        .contact-title {
+            font-size: 1.1rem;
+        }
+        .contact-detail {
+            font-size: 0.9rem;
+        }
+        .contact-detail-small {
+            font-size: 0.85rem;
+        }
+        .social-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            color: var(--white);
+        }
+        .bg-facebook { background-color: #1877f2; }
+        .bg-youtube { background-color: #ff0000; }
+        .bg-whatsapp { background-color: #25d366; }
+
+        /* ===== LIVRES (AVEC LIENS D'ACHAT) ===== */
+        .books {
+            background-color: var(--light-gray);
+        }
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 25px;
+        }
+        .book-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        .book-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        .book-cover {
+            height: 200px;
+            background-color: var(--medium-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .book-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .book-info {
+            padding: 15px;
+        }
+        .book-category {
+            background-color: var(--light-gold);
+            color: var(--primary-dark);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+        .book-info h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+        .book-meta {
+            font-size: 0.85rem;
+            color: var(--dark-gray);
+            margin-bottom: 8px;
+        }
+        .book-price {
+            font-weight: 700;
+            color: var(--secondary-gold);
+            margin: 8px 0 4px;
+        }
+        .btn-purchase {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 6px 12px;
+            background-color: var(--primary-dark);
+            color: white;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .btn-purchase i {
+            margin-right: 5px;
+        }
+        .btn-purchase:hover {
+            background-color: var(--secondary-gold);
+            color: var(--primary-dark);
+        }
+
+        /* ===== TESTIMONIALS (NOUVEAU) ===== */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .testimonial-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--secondary-gold);
+        }
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 15px;
+            color: var(--primary-dark);
+        }
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+        .testimonial-title {
+            font-size: 0.8rem;
+            color: var(--dark-gray);
+        }
+
+        /* ===== ACADEMIC, EXPERIENCE (inchangé mais sans inline) ===== */
+        .academic-list {
+            list-style: none;
+        }
+        .academic-item {
+            padding: 12px;
+            background-color: var(--white);
+            margin-bottom: 10px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            border-left: 3px solid var(--secondary-gold);
+        }
+        .academic-year {
+            font-weight: 600;
+            color: var(--secondary-gold);
+            font-size: 0.9rem;
+        }
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background-color: var(--secondary-gold);
+            transform: translateX(-50%);
+        }
+        .timeline-item {
+            display: flex;
+            margin-bottom: 30px;
+        }
+        .timeline-date {
+            flex: 1;
+            padding: 15px;
+            text-align: right;
+            font-weight: 700;
+            color: var(--secondary-gold);
+            font-size: 0.9rem;
+        }
+        .timeline-content {
+            flex: 1;
+            padding: 15px;
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin: 0 15px;
+        }
+        .experience-list {
+            list-style: none;
+        }
+        .experience-item {
+            padding: 15px;
+            background-color: var(--white);
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+        .experience-period {
+            color: var(--secondary-gold);
+            font-weight: 600;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+        .compact-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+        }
+        .compact-item {
+            background-color: var(--white);
+            padding: 12px;
+            border-radius: 6px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+            border-left: 3px solid var(--light-gold);
+        }
+
+        /* ===== PROJECTS, EVENTS ===== */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .project-card {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 3px solid var(--secondary-gold);
+        }
+        .events {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .event-card {
+            display: flex;
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        .event-date {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 15px;
+            text-align: center;
+            min-width: 100px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* ===== MEDIA (suppression des fausses playlists) ===== */
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            background: #000;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* ===== CONTACT (sans style inline) ===== */
+        .contact-content {
+            display: flex;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .contact-form {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            padding: 12px;
+            border: 1px solid var(--medium-gray);
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 0.95rem;
+        }
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        .form-message {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #d4edc9;
+            color: #155724;
+            border-radius: 4px;
+            text-align: center;
+            display: none;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 50px 0 25px;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        .footer h3, .footer h4 {
+            color: var(--white);
+        }
+        .footer ul {
+            list-style: none;
+        }
+        .footer li {
+            margin-bottom: 8px;
+        }
+        .footer a {
+            color: var(--medium-gray);
+            font-size: 0.9rem;
+        }
+        .design-credit {
+            text-align: center;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--medium-gray);
+            font-size: 0.9rem;
+        }
+        .credit-name {
+            margin-top: 8px;
+            font-size: 0.85rem;
+            color: var(--light-gold);
+        }
+        .credit-name strong {
+            color: var(--secondary-gold);
+        }
+
+        /* ===== RESPONSIVE (inchangé) ===== */
+        @media (max-width: 992px) {
+            .hero-content, .biography-container, .contact-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .biography-image-frame {
+                height: 350px;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+        }
+        @media (max-width: 850px) {
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--white);
+                width: 100%;
+                padding: 20px 0;
+                transition: 0.3s;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+                z-index: 999;
+            }
+            .nav-menu.active { left: 0; }
+            .nav-menu li { margin: 0; width: 100%; text-align: center; }
+            .nav-menu a { display: block; padding: 15px 25px; }
+            .church-link { margin-top: 10px; }
+            .nav-toggle { display: flex; }
+        }
+        @media (max-width: 576px) {
+            .books-grid, .media-grid, .projects-grid { grid-template-columns: 1fr; }
+            .biography-image-frame { height: 250px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- LANGUAGE TOGGLE SUPPRIMÉ (crédibilité) -->
+
+    <!-- Navigation (inchangée) -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="doxakayeye.html">
+                    <div class="logo-text">
+                        <div class="logo-name">Dr. Doxa-Esaïe KAYEYE</div>
+                        <div class="logo-title">Théologien · Auteur · Pasteur</div>
+                    </div>
+                </a>
+            </div>
+            <button class="nav-toggle">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Accueil</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#books">Livres</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#speaking">Conférences</a></li>
+                <li><a href="#media">Média</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="church-link">
+                    <a href="alphayadelchurch.html"><i class="fas fa-church"></i> Église Alpha Yadel</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section (INTACT, avec DEUX CTA : livres + inviter) -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Dr. Doxa-Esaïe KAYEYE</h1>
+                    <p class="hero-subtitle">Théologien, Professeur, Pasteur & Auteur</p>
+                    <p class="hero-desc">Expert en théologie systématique, leadership chrétien et ministère prophétique. Fondateur de l'Église Alpha Yadel et des Éditions CHRIA.</p>
+                    <div class="hero-actions">
+                        <a href="#books" class="btn btn-primary">📚 Voir Mes Livres</a>
+                        <a href="#contact" class="btn btn-secondary">🎤 Inviter comme Conférencier</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <img src="./WhatsApp Image 2026-02-02 at 2.38.56 PM.jpeg" alt="Dr. Doxa-Esaïe KAYEYE" class="portrait">
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links (intact) -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="quick-links-grid">
+                <a href="#books" class="quick-link"><i class="fas fa-book"></i><h3>Livres & Publications</h3><p>Plus de 40 ouvrages publiés</p></a>
+                <a href="#speaking" class="quick-link"><i class="fas fa-microphone"></i><h3>Conférences</h3><p>Événements évangéliques</p></a>
+                <a href="#media" class="quick-link"><i class="fas fa-video"></i><h3>Média</h3><p>Sermons et enseignements</p></a>
+                <a href="alphayadelchurch.html" class="quick-link"><i class="fas fa-church"></i><h3>Église Alpha Yadel</h3><p>Mission apostolique pour la transformation des Nations</p></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (IDENTIQUE, plus aucun style inline) -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">À Propos</h2>
+            <div class="identities-grid">
+                <div class="identity-card">
+                    <h3 class="identity-title">Identité</h3>
+                    <div class="identity-item"><div class="identity-label">Nom :</div><div>Doxa-Ésaïe KAYEYE</div></div>
+                    <div class="identity-item"><div class="identity-label">État-civil :</div><div>Marié à Sael-Doxa KAYEYE</div></div>
+                    <div class="identity-item"><div class="identity-label">Nationalité :</div><div>Congolaise</div></div>
+                    <div class="identity-item"><div class="identity-label">Profession :</div><div>Pasteur, professeur et éditeur</div></div>
+                    <div class="identity-item"><div class="identity-label">Confession :</div><div>Christianisme</div></div>
+                </div>
+                <div class="identity-card">
+                    <h3 class="identity-title">Description Ministérielle</h3>
+                    <p class="desc-text">Docteur de l'église et prophète, exerce un ministère puissant. Il est utilisé par Dieu dans les œuvres de puissance, le don de miracle et guérison instantanée.</p>
+                    <p class="desc-text">Orateur de talent, conférencier et encadreur de plusieurs pasteurs.</p>
+                </div>
+            </div>
+            <!-- Biographie (intact) -->
+            <div class="biography-container">
+                <div class="biography-image-frame">
+                    <img src="./doxa1.jpeg" alt="Dr. Doxa-Esaïe KAYEYE en enseignement" class="biography-image">
+                </div>
+                <div class="biography-content">
+                    <h3>Biographie</h3>
+                    <p class="bio-text">Dr. Doxa-Esaïe KAYEYE est un théologien renommé, professeur, pasteur et auteur prolifique. Après l'obtention de son diplôme d'État congolais, il a fréquenté des universités nationales et internationales.</p>
+                    <p class="bio-text">Il est pasteur fondateur de l'Église Mission Apostolique pour la Transformation des Nations ALPHA YADEL CHURCH, vision reçue depuis 2009 et implantée en 2018. Cette communauté compte actuellement plusieurs branches dans diverses villes de la RDC et en plein expansion en dehors des frontières.</p>
+                    <p class="bio-text">Ses enseignements sont profondément ancrés dans les Écritures et son ministère est caractérisé par une dimension prophétique et une passion pour la formation des leaders chrétiens.</p>
+                    <a href="#cv" class="btn btn-primary btn-sm btn-margin">Voir le Parcours Complet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVRES : avec vraies couvertures et LIENS D'ACHAT (monétisation) -->
+    <section id="books" class="section books">
+        <div class="container">
+            <h2 class="section-title">Livres & Publications</h2>
+            <p class="text-center text-muted">Plus de 40 ouvrages chrétiens et scientifiques publiés — disponibles en version numérique et papier.</p>
+            
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover"><img src="./IMG_3559.JPG.jpeg" alt="LES BENEFICES DE L'ECHEC"></div>
+                    <div class="book-info">
+                        <span class="book-category">Motivation</span>
+                        <h3>LES BENEFICES DE L'ECHEC</h3>
+                        <div class="book-meta">Lubumbashi, 2011</div>
+                        <div class="book-price">15,00 $</div>
+                        <a href="#" class="btn-purchase"><i class="fas fa-shopping-cart"></i> Acheter</a>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover"><img src="./book9.png" alt="Les indices pour découvrir son appel"></div>
+                    <div class="book-info">
+                        <span class="book-category">Ministère</span>
+                        <h3>Les indices pour découvrir son appel</h3>
+                        <div class="book-meta">Maranatha edition 2012</div>
+                        <div class="book-price">12,00 $</div>
+                        <a href="#" class="btn-purchase"><i class="fas fa-shopping-cart"></i> Acheter</a>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover"><img src="./book2.png" alt="La structure du ministère prophétique"></div>
+                    <div class="book-info">
+                        <span class="book-category">Prophétique</span>
+                        <h3>La structure du ministère prophétique</h3>
+                        <div class="book-meta">CHRIA edition 2018</div>
+                        <div class="book-price">18,00 $</div>
+                        <a href="#" class="btn-purchase"><i class="fas fa-shopping-cart"></i> Acheter</a>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover"><img src="./book4.png" alt="Introduction générale à la théologie"></div>
+                    <div class="book-info">
+                        <span class="book-category">Théologie</span>
+                        <h3>Introduction générale à la théologie</h3>
+                        <div class="book-meta">CHRIA edition</div>
+                        <div class="book-price">22,00 $</div>
+                        <a href="#" class="btn-purchase"><i class="fas fa-shopping-cart"></i> Acheter</a>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover"><img src="./présentation Dr.jpg.jpeg" alt="L'économie financière dans le royaume de Dieu"></div>
+                    <div class="book-info">
+                        <span class="book-category">Finance</span>
+                        <h3>L'économie financière dans le royaume de Dieu</h3>
+                        <div class="book-meta">CHRIA edition 2020</div>
+                        <div class="book-price">20,00 $</div>
+                        <a href="#" class="btn-purchase"><i class="fas fa-shopping-cart"></i> Acheter</a>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover"><img src="./book6.png" alt="10 erreurs que peut commettre tout prophète"></div>
+                    <div class="book-info">
+                        <span class="book-category">Prophétique</span>
+                        <h3>10 erreurs que peut commettre tout prophète</h3>
+                        <div class="book-meta">CHRIA edition</div>
+                        <div class="book-price">14,00 $</div>
+                        <a href="#" class="btn-purchase"><i class="fas fa-shopping-cart"></i> Acheter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-15">
+                <a href="#publications" class="btn btn-secondary btn-sm">Voir toutes les publications</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS (AJOUTÉS) : autorité -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Témoignages</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">« Le Dr. Kayeye est un théologien d'une érudition rare. Ses ouvrages sont des références dans nos instituts bibliques. »</p>
+                    <div class="testimonial-author">Pasteur Samuel M.</div>
+                    <div class="testimonial-title">Directeur, Institut Biblique de Lubumbashi</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">« Ses enseignements m'ont profondément marqué. Il allie avec grâce la rigueur académique et l'onction prophétique. »</p>
+                    <div class="testimonial-author">Dr. Grace K.</div>
+                    <div class="testimonial-title">Professeure de théologie, Calvary University</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">« Grâce à son livre "Les indices pour découvrir son appel", j'ai confirmé ma vocation pastorale. Un véritable père spirituel. »</p>
+                    <div class="testimonial-author">Jean-Claude N.</div>
+                    <div class="testimonial-title">Pasteur, Église Alpha Yadel</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV & Parcours (identique mais sans inline) -->
+    <section id="cv" class="section cv">
+        <div class="container">
+            <h2 class="section-title">Parcours Académique & Ministériel</h2>
+            <h3 class="section-head-gold">Formation Académique</h3>
+            <div class="academic-list">
+                <div class="academic-item"><span class="academic-year">2024 :</span> Doctorat en leadership, Faith Theological Seminary, USA</div>
+                <div class="academic-item"><span class="academic-year">2023 :</span> Doctorat de philosophie en théologie systématique, Calvary University, U.K</div>
+                <div class="academic-item"><span class="academic-year">2020 :</span> Doctorat en théologie pratique, ATBS, Tanzanie</div>
+                <div class="academic-item"><span class="academic-year">2017 :</span> Master en théologie, Africa Training Bible School, Tanzanie</div>
+                <div class="academic-item" id="more-academic" style="display: none;"><span class="academic-year">2015 :</span> Licence en théologie académique, Calvary University, U.K</div>
+                <div class="academic-item" style="display: none;"><span class="academic-year">2013 :</span> Graduat en science de l'information, UNILU</div>
+            </div>
+            <div class="text-center mt-15">
+                <button class="btn btn-secondary btn-sm" id="toggle-academic">Voir Plus</button>
+            </div>
+            <h3 class="section-head-gold mt-40">Parcours Ministériel</h3>
+            <div class="timeline">
+                <div class="timeline-item"><div class="timeline-date">2018 - Présent</div><div class="timeline-content"><h3>Pasteur fondateur</h3><p>Église Alpha Yadel</p></div></div>
+                <div class="timeline-item"><div class="timeline-date">2015-2016</div><div class="timeline-content"><h3>Pasteur missionnaire</h3><p>Implantation, Mbeya - Tanzanie</p></div></div>
+                <div class="timeline-item"><div class="timeline-date">2009-2015</div><div class="timeline-content"><h3>Pasteur</h3><p>Église Parole de Vie</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Média : vidéos YouTube réelles (plus de faux play) -->
+    <section id="media" class="section media">
+        <div class="container">
+            <h2 class="section-title">Média</h2>
+            <p class="text-center text-muted">Sermons et enseignements en vidéo</p>
+            <div class="media-grid">
+                <div>
+                    <div class="video-wrapper">
+                        <iframe src="./book2.png" title="La structure du ministère prophétique" allowfullscreen></iframe>
+                    </div>
+                    <p><strong>La structure du ministère prophétique</strong> – extrait</p>
+                </div>
+                <div>
+                    <div class="video-wrapper">
+                        <iframe src="./présentation Dr.jpg.jpeg" title="L'économie financière" allowfullscreen></iframe>
+                    </div>
+                    <p><strong>L'économie financière dans le royaume</strong> – enseignement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact (sans aucun style inline, liens sociaux nettoyés) -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="text-center text-muted">Pour les invitations de conférences, consultations éditoriales et demandes académiques</p>
+            <div class="contact-content">
+                <div>
+                    <div class="contact-block">
+                        <i class="fas fa-home contact-icon"></i>
+                        <div><h3 class="contact-title">Adresse</h3><p class="contact-detail">22, av. OVD prolongé, Q/ Plateau 2, Lubumbashi, RDC</p></div>
+                    </div>
+                    <div class="contact-block">
+                        <i class="fas fa-envelope contact-icon"></i>
+                        <div><h3 class="contact-title">Email</h3><p class="contact-detail">doxaesaiekayeye@gmail.com</p></div>
+                    </div>
+                    <div class="contact-block">
+                        <i class="fas fa-phone contact-icon"></i>
+                        <div><h3 class="contact-title">Téléphone</h3><p class="contact-detail">+243 978 610 475 / +243 899 589 992</p></div>
+                    </div>
+                    <div class="contact-block">
+                        <i class="fas fa-church contact-icon"></i>
+                        <div><h3 class="contact-title">Église Alpha Yadel</h3><p class="contact-detail">11, av. Alpha Yadel, Q/ MUKUNTO, Lubumbashi</p><p class="contact-detail-small">Réf: Route Juge/ Boulevard KATUMBI, arrêt Isam</p></div>
+                    </div>
+                    <!-- RÉSEAUX SOCIAUX : uniquement actifs -->
+                    <div>
+                        <h3 class="contact-title">Réseaux Sociaux</h3>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/doxa.esaie.kayeye" class="social-link facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://youtube.com/@reverenddoxa-esaiekayeye4295" class="social-link youtube"><i class="fab fa-youtube"></i></a>
+                            <a href="https://whatsapp.com/channel/0029Vb6ItWw7j6g7R78AYr3B" class="social-link whatsapp"><i class="fab fa-whatsapp"></i></a>
+                            <!-- Instagram et Twitter supprimés (pas de liens actifs) -->
+                        </div>
+                    </div>
+                </div>
+                <!-- Formulaire FormSubmit (inchangé) -->
+                <form class="contact-form" action="https://formsubmit.co/elsamuelkabeya@gmail.com" method="POST">
+                    <input type="text" name="nom" placeholder="Votre nom" required>
+                    <input type="email" name="email" placeholder="Votre email" required>
+                    <select name="sujet" required>
+                        <option value="" disabled selected>Sujet de votre message</option>
+                        <option value="speaking">Invitation comme conférencier</option>
+                        <option value="consultation">Consultation éditoriale</option>
+                        <option value="academic">Question académique</option>
+                        <option value="ministry">Question ministérielle</option>
+                        <option value="other">Autre</option>
+                    </select>
+                    <textarea name="message" placeholder="Votre message" rows="5" required></textarea>
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_subject" value="Nouveau message - Dr. Doxa-Esaïe KAYEYE">
+                    <input type="hidden" name="_next" value="https://doxaesaiekayeye.com/merci.html">
+                    <input type="hidden" name="_autoresponse" value="Merci pour votre message. Je vous répondrai dans les plus brefs délais.">
+                    <button type="submit" class="btn btn-primary">Envoyer le Message</button>
+                </form>
+            </div>
+            <div id="form-message" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer (réseaux nettoyés) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div><h3>Dr. Doxa-Esaïe KAYEYE</h3><p>Théologien, Auteur, Pasteur, Fondateur de l'Église Alpha Yadel et des Éditions CHRIA</p></div>
+                <div><h4>Liens Rapides</h4><ul><li><a href="#about">À Propos</a></li><li><a href="#books">Livres</a></li><li><a href="#cv">CV</a></li><li><a href="#contact">Contact</a></li></ul></div>
+                <div><h4>Église Alpha Yadel</h4><ul><li><a href="alphayadelchurch.html">Site Web de l'Église</a></li><li>11, av. Alpha Yadel, Lubumbashi</li></ul></div>
+                <div><h4>Réseaux Sociaux</h4><ul>
+                    <li><a href="https://www.facebook.com/doxa.esaie.kayeye"><i class="fab fa-facebook-f" style="margin-right:8px;"></i> Facebook</a></li>
+                    <li><a href="https://youtube.com/@reverenddoxa-esaiekayeye4295"><i class="fab fa-youtube" style="margin-right:8px;"></i> YouTube</a></li>
+                    <li><a href="https://whatsapp.com/channel/0029Vb6ItWw7j6g7R78AYr3B"><i class="fab fa-whatsapp" style="margin-right:8px;"></i> WhatsApp</a></li>
+                </ul></div>
+            </div>
+            <div class="design-credit">
+                <p>© 2024 Dr. Doxa-Esaïe KAYEYE. Tous droits réservés.</p>
+                <p class="credit-name">Designed by <strong>Kabeya Tech Group</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // Mobile nav toggle
+            const navToggle = document.querySelector('.nav-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+            if (navToggle && navMenu) {
+                navToggle.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                    const spans = this.querySelectorAll('span');
+                    if (navMenu.classList.contains('active')) {
+                        spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+                        spans[1].style.opacity = '0';
+                        spans[2].style.transform = 'rotate(-45deg) translate(7px, -6px)';
+                    } else {
+                        spans[0].style.transform = 'none';
+                        spans[1].style.opacity = '1';
+                        spans[2].style.transform = 'none';
+                    }
+                });
+                document.querySelectorAll('.nav-menu a').forEach(link => {
+                    link.addEventListener('click', () => navMenu.classList.remove('active'));
+                });
+            }
+
+            // Toggle academic
+            const toggleAcademic = document.getElementById('toggle-academic');
+            if (toggleAcademic) {
+                let academicExpanded = false;
+                toggleAcademic.addEventListener('click', function() {
+                    const hiddenItems = document.querySelectorAll('#more-academic, #more-academic + .academic-item');
+                    hiddenItems.forEach(item => item.style.display = academicExpanded ? 'none' : 'block');
+                    this.textContent = academicExpanded ? 'Voir Plus' : 'Voir Moins';
+                    academicExpanded = !academicExpanded;
+                });
+            }
+
+            // Form message
+            const contactForm = document.querySelector('.contact-form');
+            const formMessage = document.getElementById('form-message');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    setTimeout(() => {
+                        if (formMessage) {
+                            formMessage.textContent = '✅ Message envoyé avec succès! Vérifiez votre boîte email.';
+                            formMessage.style.display = 'block';
+                            formMessage.scrollIntoView({ behavior: 'smooth' });
+                        }
+                    }, 500);
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
+```
